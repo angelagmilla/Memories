@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustración vintage de recuerdo de ecografía en álbum Baby trip">
+  <defs>
+    <radialGradient id="ecoGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#485B68" />
+      <stop offset="70%" stop-color="#26333D" />
+      <stop offset="100%" stop-color="#19232B" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="#F5EBDC" />
+  <!-- Ventana de ecografía vintage -->
+  <rect x="115" y="42" width="570" height="356" rx="18" fill="url(#ecoGlow)" stroke="#CBB79B" stroke-width="5" />
+  <path d="M165 86 Q400 32 635 86 L555 344 Q400 374 245 344 Z" fill="#324452" opacity="0.5" />
+  <!-- Silueta cálida y corazoncito -->
+  <circle cx="385" cy="205" r="56" fill="#DCE6EC" opacity="0.22" />
+  <circle cx="430" cy="238" r="38" fill="#DCE6EC" opacity="0.18" />
+  <path d="M400 264 C400 264 338 224 338 184 C338 162 356 148 375 148 C389 148 397 156 400 165 C403 156 411 148 425 148 C444 148 462 162 462 184 C462 224 400 264 400 264 Z" fill="#F2C9A8" opacity="0.92" />
+  <path d="M210 310 H285 L302 288 L322 328 L342 298 L360 310 H590" fill="none" stroke="#F4D39C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <text x="148" y="84" fill="#D5E2EA" font-family="Courier New, monospace" font-size="16" font-weight="bold">SEMANA 20 · ECOGRAFÍA</text>
+  <text x="652" y="84" text-anchor="end" fill="#F4D39C" font-family="Courier New, monospace" font-size="15">148 BPM</text>
+  <text x="400" y="440" text-anchor="middle" fill="#6B5647" font-family="Georgia, serif" font-size="22" font-style="italic">«Nuestro pequeño latido en el álbum»</text>
+</svg>

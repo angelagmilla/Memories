@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Reserva de ejemplo Casa do Bairro Alto Lisboa">
+  <rect width="720" height="420" rx="22" fill="#FFFDF9" stroke="#C79FB4" stroke-width="4" />
+  <rect x="2" y="2" width="716" height="72" rx="18" fill="#73425B" />
+  <text x="36" y="46" fill="#FFFDF8" font-family="Georgia, serif" font-size="25" font-weight="bold">RESERVA CONFIRMADA · ALOJAMIENTO</text>
+  <circle cx="668" cy="38" r="14" fill="#F8EFF3" stroke="#E5C8D7" stroke-width="3" />
+
+  <text x="36" y="128" fill="#73425B" font-family="Georgia, serif" font-size="30" font-weight="bold">Casa do Bairro Alto</text>
+  <text x="36" y="158" fill="#5C4A52" font-family="sans-serif" font-size="16">Rua da Rosa 148, 1200-389 Lisboa · Portugal</text>
+
+  <line x1="36" y1="184" x2="684" y2="184" stroke="#D8BCCC" stroke-width="2" stroke-dasharray="7 5" />
+
+  <rect x="36" y="206" width="200" height="84" rx="12" fill="#F8EFF3" stroke="#D8BCCC" />
+  <text x="54" y="234" fill="#73425B" font-family="Courier New, monospace" font-size="13" font-weight="bold">CHECK-IN</text>
+  <text x="54" y="264" fill="#2B211B" font-family="Georgia, serif" font-size="22" font-weight="bold">14 may · 13:30</text>
+
+  <rect x="260" y="206" width="200" height="84" rx="12" fill="#F8EFF3" stroke="#D8BCCC" />
+  <text x="278" y="234" fill="#73425B" font-family="Courier New, monospace" font-size="13" font-weight="bold">CHECK-OUT</text>
+  <text x="278" y="264" fill="#2B211B" font-family="Georgia, serif" font-size="22" font-weight="bold">16 may · 11:00</text>
+
+  <rect x="484" y="206" width="200" height="84" rx="12" fill="#FBF2DE" stroke="#DFBD7A" />
+  <text x="502" y="234" fill="#8A5416" font-family="Courier New, monospace" font-size="13" font-weight="bold">LOCALIZADOR</text>
+  <text x="502" y="266" fill="#4A2E0E" font-family="Courier New, monospace" font-size="24" font-weight="bold">CBA-8492</text>
+
+  <text x="36" y="334" fill="#4E3F47" font-family="sans-serif" font-size="16">Habitación doble superior con balcón · 2 huéspedes · Desayuno artesanal incluido</text>
+  <text x="36" y="366" fill="#8C7380" font-family="Courier New, monospace" font-size="13">COMPROBANTE OFFLINE DE EJEMPLO · SIN COSTE EXTERNO</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustración vintage de patucos, luna y estrellas para álbum del bebé">
+  <defs>
+    <linearGradient id="warmNursery" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF1E2" />
+      <stop offset="55%" stop-color="#F6E5D8" />
+      <stop offset="100%" stop-color="#EADAC9" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#warmNursery)" />
+  <rect x="28" y="28" width="744" height="424" rx="22" fill="none" stroke="#CFB99E" stroke-width="3" stroke-dasharray="9 7" />
+  <!-- Luna creciente y estrellitas -->
+  <path d="M215 110 C175 122 152 162 162 204 C172 246 212 272 254 264 C222 256 198 228 196 192 C194 156 202 128 215 110 Z" fill="#E3B15B" />
+  <polygon points="295,120 301,134 316,136 305,146 308,161 295,153 282,161 285,146 274,136 289,134" fill="#D58363" />
+  <polygon points="560,112 565,123 577,125 568,133 570,145 560,139 550,145 552,133 543,125 555,123" fill="#6F947B" />
+  <circle cx="628" cy="172" r="7" fill="#E3B15B" opacity="0.8" />
+  <!-- Patucos tejidos vintage -->
+  <g transform="translate(310, 195)">
+    <path d="M20 75 C12 45 36 18 74 22 L92 66 C118 68 136 86 134 108 C132 126 112 134 74 134 C34 134 26 108 20 75 Z" fill="#C96D54" stroke="#6E382A" stroke-width="4" />
+    <path d="M36 34 C54 44 76 42 88 28" fill="none" stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" />
+    <circle cx="88" cy="64" r="6" fill="#F7E4C4" />
+  </g>
+  <g transform="translate(465, 222) scale(0.92)">
+    <path d="M20 75 C12 45 36 18 74 22 L92 66 C118 68 136 86 134 108 C132 126 112 134 74 134 C34 134 26 108 20 75 Z" fill="#648B73" stroke="#314E3C" stroke-width="4" />
+    <path d="M36 34 C54 44 76 42 88 28" fill="none" stroke="#FFFDF8" stroke-width="4" stroke-linecap="round" />
+    <circle cx="88" cy="64" r="6" fill="#F7E4C4" />
+  </g>
+  <text x="400" y="405" text-anchor="middle" fill="#5D473B" font-family="Georgia, serif" font-size="25" font-weight="bold">Primeros recuerdos y patucos</text>
+</svg>

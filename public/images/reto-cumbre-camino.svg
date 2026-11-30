@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustración vintage del amanecer en cumbre de montaña para reto personal">
+  <defs>
+    <linearGradient id="alpineSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D98C5F" />
+      <stop offset="50%" stop-color="#F2C88B" />
+      <stop offset="100%" stop-color="#F8E7C8" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#alpineSky)" />
+  <circle cx="520" cy="148" r="52" fill="#FFF7DE" opacity="0.92" />
+  <!-- Cordilleras en capas -->
+  <path d="M0 330 L150 205 L295 290 L460 165 L635 280 L800 215 L800 480 L0 480 Z" fill="#6D8A76" opacity="0.72" />
+  <path d="M0 375 L185 248 L355 342 L530 225 L715 338 L800 295 L800 480 L0 480 Z" fill="#3B624B" />
+  <path d="M0 420 L220 340 L430 402 L650 355 L800 398 L800 480 L0 480 Z" fill="#254233" />
+  <!-- Banderín en la cima -->
+  <line x1="460" y1="165" x2="460" y2="112" stroke="#4D2F22" stroke-width="4" stroke-linecap="round" />
+  <polygon points="460,114 508,128 460,142" fill="#C45638" />
+  <!-- Sendero serpenteante -->
+  <path d="M290 480 Q360 425 425 415 T525 352" fill="none" stroke="#F4DEC0" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round" />
+  <text x="40" y="452" fill="#F8EBD6" font-family="Courier New, monospace" font-size="16" font-weight="bold">META SUPERADA · MIRADOR NORTE · 2.140 M</text>
+</svg>

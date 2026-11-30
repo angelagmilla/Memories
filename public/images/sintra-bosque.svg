@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustración de los jardines y torreón de Sintra entre la bruma">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9dcd4" />
+      <stop offset="60%" stop-color="#e5efe9" />
+      <stop offset="100%" stop-color="#f4f6f1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#mist)" />
+  <!-- Colinas entre niebla -->
+  <path d="M0 320 Q180 210 380 285 T800 265 L800 480 L0 480 Z" fill="#89a894" opacity="0.55" />
+  <path d="M0 360 Q220 260 470 330 T800 310 L800 480 L0 480 Z" fill="#527562" opacity="0.78" />
+  <!-- Torreón de piedra -->
+  <rect x="355" y="138" width="90" height="190" rx="4" fill="#d9cfb8" stroke="#9d9078" stroke-width="3" />
+  <polygon points="342,140 400,82 458,140" fill="#7c5642" />
+  <rect x="382" y="176" width="36" height="58" rx="18" fill="#3b4d44" />
+  <rect x="335" y="136" width="130" height="14" rx="3" fill="#c7bba2" />
+  <!-- Cipreses y vegetación en primer plano -->
+  <path d="M0 480 L0 390 Q160 340 310 400 T640 390 Q730 365 800 395 L800 480 Z" fill="#2c473a" />
+  <ellipse cx="148" cy="340" rx="28" ry="88" fill="#233a2f" />
+  <ellipse cx="204" cy="365" rx="22" ry="68" fill="#315242" />
+  <ellipse cx="628" cy="348" rx="30" ry="92" fill="#233a2f" />
+  <ellipse cx="686" cy="372" rx="22" ry="64" fill="#315242" />
+</svg>

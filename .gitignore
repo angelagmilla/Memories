@@ -1,0 +1,32 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.*
+
+# Build y exportación estática (Next.js + Capacitor webDir)
+/.next/
+/out/
+/build/
+
+# Entorno y secretos (solo .env.example se versiona)
+.env
+.env.*
+!.env.example
+
+# Logs y cachés
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Sistemas operativos y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Plataformas nativas generadas (se versionarán según criterio al inicializar nativo)
+/android/
+/ios/

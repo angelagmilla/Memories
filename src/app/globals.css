@@ -1,0 +1,319 @@
+@import "tailwindcss";
+
+:root {
+  --surface-paper: #f3eadc;
+  --surface-card: #fffdf8;
+  --surface-kraft: #e7d8c1;
+  --ink-primary: #2b211b;
+  --ink-muted: #65564a;
+  --accent-terracotta: #b85334;
+  --accent-sage: #3f6e52;
+  --accent-ochre: #c6862e;
+  --accent-navy: #2b5b78;
+  --accent-plum: #73425b;
+  --line-paper: rgba(133, 108, 84, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--surface-paper);
+  background-image:
+    radial-gradient(rgba(125, 96, 68, 0.085) 1px, transparent 1px),
+    radial-gradient(circle at 8% 8%, rgba(217, 174, 114, 0.28), transparent 36%),
+    radial-gradient(circle at 92% 16%, rgba(196, 122, 92, 0.18), transparent 34%),
+    radial-gradient(circle at 14% 78%, rgba(114, 152, 128, 0.15), transparent 36%),
+    radial-gradient(circle at 88% 82%, rgba(140, 102, 122, 0.13), transparent 34%),
+    linear-gradient(180deg, #f6eee2 0%, #eee2cf 100%);
+  background-size:
+    22px 22px,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-attachment: fixed;
+  color: var(--ink-primary);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  overflow-x: clip;
+}
+
+/* Tipografía de diario / álbum 100% local (sin llamadas externas) */
+.font-editorial {
+  font-family:
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Book Antiqua",
+    Palatino,
+    Georgia,
+    "Times New Roman",
+    serif;
+}
+
+.font-journal {
+  font-family:
+    "Segoe Print",
+    "Bradley Hand",
+    "Noteworthy",
+    "Palatino Linotype",
+    Georgia,
+    serif;
+}
+
+.font-stamp {
+  font-family:
+    "American Typewriter",
+    "Courier New",
+    Courier,
+    ui-monospace,
+    SFMono-Regular,
+    monospace;
+}
+
+/* Utilidades de área segura para dispositivos móviles con notch (Capacitor iOS/Android) */
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+}
+
+.safe-bottom-fab {
+  padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.safe-x {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* Superficies artesanales tipo retazos */
+.paper-sheet {
+  background-color: var(--surface-card);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 253, 248, 0.97) 0%,
+    rgba(249, 242, 230, 0.97) 100%
+  );
+  box-shadow:
+    0 2px 6px rgba(68, 49, 34, 0.08),
+    0 10px 20px -14px rgba(68, 49, 34, 0.24);
+}
+
+.paper-kraft {
+  background-color: #eadbc4;
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(132, 99, 68, 0.05) 0px,
+      rgba(132, 99, 68, 0.05) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+}
+
+.paper-lined {
+  background-color: #fff9ea;
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent 28px,
+      rgba(194, 96, 70, 0.24) 28px,
+      rgba(194, 96, 70, 0.24) 29px,
+      transparent 29px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 27px,
+      rgba(154, 121, 74, 0.16) 27px,
+      rgba(154, 121, 74, 0.16) 28px
+    );
+}
+
+/* Borde superior de correo aéreo vintage para tarjetas de vuelo */
+.airmail-bar {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #b85334 0px,
+    #b85334 10px,
+    #f6fafe 10px,
+    #f6fafe 16px,
+    #2b5b78 16px,
+    #2b5b78 26px,
+    #f6fafe 26px,
+    #f6fafe 32px
+  );
+}
+
+/* Borde de mantel / carta vintage para tarjetas de restaurante */
+.bistro-bar {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(198, 134, 46, 0.45) 0px,
+    rgba(198, 134, 46, 0.45) 12px,
+    rgba(192, 92, 58, 0.35) 12px,
+    rgba(192, 92, 58, 0.35) 24px
+  );
+}
+
+/* Cinta washi decorativa semitransparente */
+.washi-tape {
+  position: relative;
+  backdrop-filter: blur(0.5px);
+  box-shadow: 0 1px 2px rgba(56, 40, 28, 0.14);
+}
+
+.washi-tape::before,
+.washi-tape::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: repeating-linear-gradient(
+    135deg,
+    transparent 0 2px,
+    rgba(255, 255, 255, 0.38) 2px 4px
+  );
+}
+
+.washi-tape::before {
+  left: 0;
+}
+
+.washi-tape::after {
+  right: 0;
+}
+
+/* Muescas de billete vintage para vuelos */
+.ticket-notches {
+  position: relative;
+}
+
+.ticket-notches::before,
+.ticket-notches::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background-color: var(--surface-paper);
+  border: 1px solid rgba(43, 91, 120, 0.28);
+  transform: translateY(-50%);
+}
+
+.ticket-notches::before {
+  left: -8px;
+}
+
+.ticket-notches::after {
+  right: -8px;
+}
+
+/* Esquineras clásicas de álbum de fotos */
+.photo-corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.photo-corner-tl {
+  top: -3px;
+  left: -3px;
+  background: linear-gradient(135deg, #4b392c 50%, transparent 50%);
+  border-top-left-radius: 2px;
+}
+
+.photo-corner-tr {
+  top: -3px;
+  right: -3px;
+  background: linear-gradient(225deg, #4b392c 50%, transparent 50%);
+  border-top-right-radius: 2px;
+}
+
+.photo-corner-bl {
+  bottom: -3px;
+  left: -3px;
+  background: linear-gradient(45deg, #4b392c 50%, transparent 50%);
+  border-bottom-left-radius: 2px;
+}
+
+.photo-corner-br {
+  bottom: -3px;
+  right: -3px;
+  background: linear-gradient(315deg, #4b392c 50%, transparent 50%);
+  border-bottom-right-radius: 2px;
+}
+
+/* Sello de pasaporte / correo */
+.vintage-stamp {
+  border: 1.5px dashed rgba(255, 248, 236, 0.45);
+  box-shadow: inset 0 0 0 2px rgba(255, 248, 236, 0.12);
+}
+
+/* Pestaña de etiqueta de álbum */
+.album-day-tab {
+  position: relative;
+  border-radius: 12px 18px 18px 12px;
+  box-shadow: 0 2px 5px rgba(68, 49, 34, 0.16);
+}
+
+/* Reglas limpias de impresión y guardado en PDF (@media print) */
+@page {
+  size: auto;
+  margin: 14mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    background-attachment: scroll !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-container {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-page-break {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

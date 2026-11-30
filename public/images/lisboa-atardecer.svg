@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustración del atardecer en Lisboa sobre el río Tajo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e6c" />
+      <stop offset="52%" stop-color="#f9c784" />
+      <stop offset="100%" stop-color="#fde8c8" />
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97b59" />
+      <stop offset="100%" stop-color="#5d7285" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="310" fill="url(#sky)" />
+  <circle cx="560" cy="185" r="56" fill="#fff3d6" opacity="0.92" />
+  <rect y="280" width="800" height="200" fill="url(#river)" />
+  <ellipse cx="560" cy="312" rx="95" ry="12" fill="#fde3b0" opacity="0.55" />
+  <ellipse cx="560" cy="342" rx="64" ry="8" fill="#fde3b0" opacity="0.38" />
+  <!-- Puente 25 de Abril silueta -->
+  <path d="M0 245 Q240 205 460 245 Q630 218 800 242" fill="none" stroke="#9e3f32" stroke-width="5" />
+  <line x1="0" y1="252" x2="800" y2="252" stroke="#873429" stroke-width="6" />
+  <rect x="232" y="160" width="12" height="125" fill="#873429" />
+  <rect x="618" y="176" width="10" height="108" fill="#873429" />
+  <!-- Tejados de Alfama en primer plano -->
+  <path d="M0 480 L0 345 L72 325 L140 355 L210 315 L295 360 L370 342 L440 385 L520 368 L615 400 L710 370 L800 392 L800 480 Z" fill="#2d3640" />
+  <polygon points="36,368 112,338 188,368" fill="#c85a32" />
+  <polygon points="154,352 222,318 294,358" fill="#b84c27" />
+  <polygon points="274,380 355,346 436,386" fill="#d46b42" />
+  <rect x="78" y="382" width="18" height="28" rx="3" fill="#f7d794" opacity="0.85" />
+  <rect x="114" y="382" width="18" height="28" rx="3" fill="#f7d794" opacity="0.65" />
+  <rect x="210" y="366" width="20" height="30" rx="3" fill="#f7d794" opacity="0.8" />
+  <rect x="342" y="392" width="22" height="32" rx="3" fill="#f7d794" opacity="0.7" />
+</svg>
