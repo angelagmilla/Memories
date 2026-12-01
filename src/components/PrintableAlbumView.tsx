@@ -1034,6 +1034,25 @@ export function PrintableAlbumView({
               config.style === "minimalista" ? "text-left" : "text-center"
             }`}
           >
+            {/* Emblema / sello oficial Memories Journal en la portada del álbum */}
+            <div
+              className={`mb-4 flex ${
+                config.style === "minimalista" ? "justify-start" : "justify-center"
+              }`}
+            >
+              <img
+                src="/images/memories-logo.jpg"
+                alt="Memories Journal"
+                className={`aspect-square rounded-full object-contain ${
+                  config.style === "scrapbook"
+                    ? "h-20 w-20 border border-[#D6C3A8] bg-[#F5ECE0] p-1 shadow-xs sm:h-24 sm:w-24"
+                    : config.style === "editorial"
+                      ? "h-16 w-16 border border-[#D8D0C2] bg-[#F5ECE0] p-0.5 sm:h-20 sm:w-20"
+                      : "h-14 w-14 border border-zinc-200 bg-[#F5ECE0] p-0.5 sm:h-16 sm:w-16"
+                }`}
+              />
+            </div>
+
             <p
               className={
                 config.style === "scrapbook"

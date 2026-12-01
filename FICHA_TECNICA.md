@@ -1,7 +1,7 @@
 # FICHA_TECNICA.md — Diario y Álbum de Recuerdos de Viaje
 
-**Última actualización:** 2026-11-30  
-**Versión base:** `1.5.0` (Hito 26 — Logotipo vintage «Memories» y acceso local con usuario y contraseña PBKDF2 a 0 €)  
+**Última actualización:** 2026-12-01  
+**Versión base:** `1.5.1` (Hito 29 — Nuevo logotipo oficial «Memories Journal» en sello redondo terracota con maleta, cámara retro y cinta salvia «EST. 2024»)  
 **Carpeta activa del proyecto:** `C:\Users\angela\.gemini\antigravity\scratch\diario-viajes`
 
 ---
@@ -60,7 +60,8 @@ diario-viajes/
 │   ├── 25-analisis-acceso-usuario-contrasena.md            # Radiografía previa (solo lectura) para acceso con usuario y contraseña
 │   ├── 26-logo-memories-y-acceso-local.md                  # Logotipo vintage «Memories» y acceso local seguro (PBKDF2 · 0 €)
 │   ├── 27-verificacion-despliegue-vercel.md                # Verificación build producción y guía de despliegue gratuito en Vercel
-│   └── 28-inicializacion-git-y-commit-inicial.md           # Inicialización Git en rama main, auditoría git status y commit inicial
+│   ├── 28-inicializacion-git-y-commit-inicial.md           # Inicialización Git en rama main, auditoría git status y commit inicial
+│   └── 29-actualizacion-logo-memories-journal.md           # Sustitución por logotipo redondo terracota «Memories Journal» (EST. 2024)
 ├── .env.example                      # Variables de entorno de ejemplo (sin secretos)
 ├── .gitignore                        # Exclusiones (.env*, node_modules, .next, out, nativos)
 ├── capacitor.config.ts               # Configuración Capacitor (webDir: "out")
@@ -76,7 +77,7 @@ diario-viajes/
 │       ├── cita-ecografia-20.svg     # Volante de cita médica offline para Wallet Baby trip
 │       ├── entrada-regaleira.svg     # Ticket/entrada offline de ejemplo para Wallet
 │       ├── lisboa-atardecer.svg      # Ilustración local offline de ejemplo
-│       ├── memories-logo.png         # Logotipo oficial «Memories» (cámara retro + sello vintage, 512×512 PNG)
+│       ├── memories-logo.jpg         # Logotipo oficial «Memories Journal» (sello redondo terracota, maleta, cámara retro y cinta salvia EST. 2024, 768×768 JPG)
 │       ├── pase-embarque-lisboa.svg  # Tarjeta de embarque offline de ejemplo para Wallet
 │       ├── reserva-hotel-lisboa.svg  # Reserva de alojamiento offline de ejemplo para Wallet
 │       ├── reto-cumbre-camino.svg    # Ilustración offline de cumbre para Retos personales
@@ -386,3 +387,10 @@ npm run cap:sync
 - **Repositorio inicializado:** Git inicializado en `C:\Users\angela\.gemini\antigravity\scratch\diario-viajes` sobre la rama principal `main` (`MinGit 2.56.1` instalado para el usuario actual en `%LOCALAPPDATA%\Programs\MinGit\cmd` y añadido al `PATH` de usuario).
 - **Auditoría de archivos versionados:** `git status` verificado sin archivos sensibles ni artefactos generados (excluidos por `.gitignore`: `.env`, `.env.*`, `node_modules/`, `.next/`, `out/`, `android/`, `ios/`; incluido únicamente `.env.example`).
 - **Commit inicial:** creado con el estado verificado de **Memories v1.5.0** (`TSC_EXIT:0`, `ESLINT_EXIT:0`, `BUILD_EXIT:0`), listo para conectar el remoto de GitHub y desplegar en Vercel (`REPORTES/28-inicializacion-git-y-commit-inicial.md`).
+
+---
+
+## 30. Actualización del logotipo oficial «Memories Journal» (Hito 29 · v1.5.1)
+
+- **Nuevo activo oficial (`public/images/memories-logo.jpg`):** procesado a 768×768 px (recorte centrado y equilibrado sobre el sello redondo terracota con maleta, cámara retro, cinta verde salvia *«EST. 2024»* y texto *«MEMORIES JOURNAL»* a partir de `Gemini_Generated_Image_azjmssazjmssazjm.jpeg`) y eliminado el archivo anterior `memories-logo.png` para no dejar activos huérfanos.
+- **Integración uniforme sin recortes ni deformaciones (`aspect-square rounded-full object-contain`):** aplicado en `src/app/layout.tsx` (`icon` y `apple`), `AuthGateScreen.tsx`, cabecera principal de `TravelDiaryApp.tsx`, `AccountModal.tsx`, portada del **Álbum imprimible / PDF** (`PrintableAlbumView.tsx`, en los 3 estilos) y portada del **Modo lectura** (`ReadingModeModal.tsx`), con 0 referencias rotas y verificación limpia (`TSC_EXIT:0`, `ESLINT_EXIT:0`, `BUILD_EXIT:0`).

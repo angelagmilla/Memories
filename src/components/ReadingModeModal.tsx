@@ -135,6 +135,13 @@ export function ReadingModeModal({
 
   const renderCover = () => (
     <section className="mx-auto max-w-2xl rounded-3xl border border-[#DBC6A4] bg-[#FFFDF8] p-6 text-center shadow-sm sm:p-10">
+      <div className="mb-4 flex justify-center">
+        <img
+          src="/images/memories-logo.jpg"
+          alt="Memories Journal"
+          className="aspect-square h-20 w-20 rounded-full border border-[#D6C3A8] bg-[#F5ECE0] object-contain p-1 shadow-xs sm:h-24 sm:w-24"
+        />
+      </div>
       <p className="font-stamp text-[11px] font-bold uppercase tracking-[0.22em] text-[#8E5D34]">
         {kindMeta.coverBadge}
       </p>

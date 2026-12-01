@@ -269,13 +269,13 @@ export function AccountModal({
           className="washi-tape pointer-events-none mx-auto mb-3 block h-4 w-24 -rotate-1 rounded-[2px] bg-[#B85334]/45"
         />
 
-        {/* Cabecera con logotipo Memories */}
+        {/* Cabecera con logotipo Memories Journal */}
         <div className="flex items-start justify-between gap-3 border-b border-dashed border-[#D8C9B4] pb-3.5">
           <div className="flex items-center gap-3">
             <img
-              src="/images/memories-logo.png"
-              alt="Memories"
-              className="h-12 w-12 shrink-0 rounded-xl border border-[#D4C3AC] bg-[#FAF4E8] object-contain p-0.5 shadow-2xs"
+              src="/images/memories-logo.jpg"
+              alt="Memories Journal"
+              className="aspect-square h-12 w-12 shrink-0 rounded-full border border-[#D4C3AC] bg-[#F5ECE0] object-contain p-0.5 shadow-2xs"
             />
             <div>
               <h2

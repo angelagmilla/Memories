@@ -229,13 +229,13 @@ export function AuthGateScreen() {
             </div>
           </div>
 
-          {/* Logotipo vintage "Memories" */}
+          {/* Logotipo oficial "Memories Journal" */}
           <div className="flex flex-col items-center text-center">
-            <div className="relative mb-3 overflow-hidden rounded-2xl border border-[#D6C3A8] bg-[#FAF4E8] p-1.5 shadow-sm">
+            <div className="relative mb-3 overflow-hidden rounded-full border border-[#D6C3A8] bg-[#F5ECE0] p-1 shadow-sm">
               <img
-                src="/images/memories-logo.png"
-                alt="Memories"
-                className="h-28 w-28 rounded-xl object-contain sm:h-32 sm:w-32"
+                src="/images/memories-logo.jpg"
+                alt="Memories Journal"
+                className="aspect-square h-28 w-28 rounded-full object-contain sm:h-36 sm:w-36"
               />
             </div>
 

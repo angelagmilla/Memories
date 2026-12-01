@@ -2146,12 +2146,12 @@ function TravelDiaryAppInner() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
             <span
-              className={`relative inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border bg-[#FAF4E8] p-0.5 shadow-sm ${brandIconBoxClass}`}
+              className={`relative inline-flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 bg-[#F5ECE0] p-0.5 shadow-sm ${brandIconBoxClass}`}
             >
               <img
-                src="/images/memories-logo.png"
-                alt="Memories"
-                className="h-full w-full rounded-[9px] object-contain"
+                src="/images/memories-logo.jpg"
+                alt="Memories Journal"
+                className="aspect-square h-full w-full rounded-full object-contain"
               />
             </span>
             <div className="min-w-0">

@@ -7,8 +7,8 @@ export const metadata: Metadata = {
   description:
     "Aplicación de diario y álbum de recuerdos con estética scrapbook vintage y cronología por día, diseñada para móvil, tablet y web.",
   icons: {
-    icon: "/images/memories-logo.png",
-    apple: "/images/memories-logo.png",
+    icon: "/images/memories-logo.jpg",
+    apple: "/images/memories-logo.jpg",
   },
 };
 
